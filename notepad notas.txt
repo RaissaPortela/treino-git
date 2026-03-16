@@ -1,0 +1,2 @@
+Notas do projeto treino-git
+Praticando branch e merge
